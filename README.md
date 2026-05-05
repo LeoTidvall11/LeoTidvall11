@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Current Focus: Completing my Fullstack studies with a heavy emphasis on the Java ecosystem.<br><br>🤝 Looking For: An internship where I can apply my skills, contribute to real-world solutions, and grow alongside a professional team.<br><br>⚡ Lifestyle: I live and work full-time out of my converted van. This lifestyle has sharpened my resourcefulness, discipline, and ability to adapt to any environment—skills that I bring directly into my coding practice.
+🎓 Current Focus: Completing my Fullstack studies with emphasis on the Java ecosystem.<br><br>🤝 Looking For: An internship where I can apply my skills, contribute to real-world solutions, and grow alongside a professional team.<br><br>⚡ Lifestyle: I live and work full-time out of my converted van. This lifestyle has sharpened my resourcefulness, discipline, and ability to adapt to any environment—skills that I bring directly into my coding practice.
 
 
 ## 🌐 Socials:
